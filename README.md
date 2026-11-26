@@ -6,8 +6,8 @@
   <a href="https://mortroguez.com">
     <img src="https://img.shields.io/badge/Portfolio-mortroguez.com-6366F1?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
   </a>
-  <a href="https://ezql.com">
-    <img src="https://img.shields.io/badge/Flagship-ezql.com-0EA5E9?style=for-the-badge&logo=go&logoColor=white" alt="EZQL" />
+  <a href="https://ezql.app">
+    <img src="https://img.shields.io/badge/Flagship-ezql.app-0EA5E9?style=for-the-badge&logo=go&logoColor=white" alt="EZQL" />
   </a>
   <a href="https://www.linkedin.com/in/ehitel-rodriguez-316a9b217/">
     <img src="https://img.shields.io/badge/LinkedIn-Ehitel_Rodriguez-0A66C2?style=for-the-badge" alt="LinkedIn" />
@@ -64,7 +64,7 @@ I design and ship **end-to-end software systems** — from high-concurrency **Go
 
 ```text
   [ Foundations ]        ──▶   [ Enterprise Scale ]        ──▶   [ Full-Stack & Mobile ]      ──▶   [ Products, DevOps & AI ]
-  .NET / C# & SQL Server       WMS, Logistics & DTS              Angular, TypeScript & Go           EZQL (ezql.com), Ecommerce
+  .NET / C# & SQL Server       WMS, Logistics & DTS              Angular, TypeScript & Go           EZQL (ezql.app), Ecommerce
   Relational Modeling          SAP / ERP Integrations            Microservices & WebSockets         Docker, K8s & Nginx
   REST APIs & Clean Code       Worker Services & Gateways        Flutter, Dart & Kotlin             AI-Driven Workflows & Tooling
 ```
@@ -81,8 +81,8 @@ I design and ship **end-to-end software systems** — from high-concurrency **Go
 <table>
   <tr>
     <td width="33%" valign="top">
-      <h3><a href="https://ezql.com">EZQL</a></h3>
-      <p><em>Flagship · Live at <a href="https://ezql.com">ezql.com</a></em></p>
+      <h3><a href="https://ezql.app">EZQL</a></h3>
+      <p><em>Flagship · Live at <a href="https://ezql.app">ezql.app</a></em></p>
       <p>
         A fast, local-first <strong>web SQL Server client</strong> built to manage multiple database connections and execute queries in real time over WebSockets.
       </p>

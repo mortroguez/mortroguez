@@ -54,7 +54,7 @@
   </text>
   <text x="26" y="170" class="mono">
     <tspan class="key">flagship:</tspan>
-    <tspan class="hl">      "ezql.com"</tspan>
+    <tspan class="hl">      "ezql.app"</tspan>
     <tspan class="dim">  # local-first web SQL Server client</tspan>
   </text>
 
